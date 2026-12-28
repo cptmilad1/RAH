@@ -1,4 +1,5 @@
 import i18n from '../../settings/locals/i18n.js'
+import BrandLogo from '../../../global/BrandLogo.jsx'
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import gsap from 'gsap'
@@ -204,7 +205,7 @@ function AboutPage() {
           <Link to="/dashboard" className="group inline-flex items-center gap-3 text-sm font-bold text-[#557365] no-underline transition hover:text-[#17352e]">
             <span className="grid size-10 place-items-center rounded-full border border-[#dfe8dc] bg-white transition group-hover:-translate-x-1" aria-hidden="true">←</span>{i18n.t("بازگشت به داشبورد")}</Link>
           <Link to="/dashboard" className="flex items-center gap-2.5 text-lg font-black text-[#17352e] no-underline">
-            <span className="grid size-9 place-items-center rounded-xl bg-[#d7f36a] text-xl shadow-[0_8px_24px_rgba(80,115,49,.16)]">{i18n.t("ر")}</span>{i18n.t("راه")}</Link>
+            <BrandLogo className="size-9 rounded-xl" />{i18n.t("راه")}</Link>
         </nav>
 
         <section className="relative grid min-h-[620px] items-center gap-4 pb-14 pt-7 sm:pt-12 lg:min-h-[690px] lg:grid-cols-[1fr_0.95fr] lg:gap-0 lg:pb-20 lg:pt-4">
