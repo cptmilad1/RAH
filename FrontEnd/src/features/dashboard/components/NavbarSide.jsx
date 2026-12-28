@@ -1,4 +1,5 @@
 import i18n from '../../settings/locals/i18n.js'
+import BrandLogo from '../../../global/BrandLogo.jsx'
 import { useEffect } from "react"
 import DashboardNavItem from "./utils/dashboearNavItems"
 import gsap from 'gsap'
@@ -24,7 +25,7 @@ function NavbarSide({navItems}) {
     <aside style={{ background: 'radial-gradient(circle at 10% 82%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 30%), linear-gradient(165deg, var(--green) 0%, var(--deep-green) 100%)' }} className="relative flex w-full min-w-0 shrink-0 flex-col px-[18px] pt-[18px] pb-[13px] text-[#f3f7ef] sm:px-[22px] sm:pt-[25px] lg:sticky lg:top-0 lg:h-screen lg:w-[286px] lg:px-[22px] lg:pt-[34px] lg:pb-[26px]">
         <div data-dashboard-brand className="flex justify-between items-center gap-[13px] px-0 lg:px-[9px]">
           <div className="flex w-full h-full gap-3">
-            <span style={{ backgroundColor: 'var(--accent)', color: 'var(--deep-green)' }} className="grid size-[39px] shrink-0 place-items-center rounded-[13px] text-[23px] font-black shadow-[0_8px_24px_rgba(215,243,106,0.16)] lg:size-[46px] lg:rounded-2xl lg:text-[25px]">{i18n.t("ر")}</span>
+            <BrandLogo className="size-[39px] rounded-[13px] lg:size-[46px] lg:rounded-2xl" />
             <span className="grid gap-0.5 text-lg font-black lg:text-[21px]">{i18n.t("راه")}<small className="text-[9px] font-medium text-[#a8c0b2] lg:text-[10px]">{i18n.t("همراه شما در شهر")}</small></span>
           </div>
           <button type="button" aria-label={t('settings.title')} title={t('settings.title')} onClick={() => navigate('/settings')} style={{ backgroundColor: 'color-mix(in srgb, var(--accent) 14%, transparent)', color: 'var(--accent)' }} className="grid size-[39px] shrink-0 place-items-center rounded-[13px] border-0 shadow-[0_8px_24px_rgba(215,243,106,0.16)] transition hover:bg-[#d7f36a]/[0.2] lg:size-[46px] lg:rounded-2xl">
