@@ -21,10 +21,11 @@ function hashToken(token) {
 }
 
 function cookieOptions(sameSite) {
+  const isProduction = process.env.NODE_ENV === 'production'
   return {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production' && true,
-    sameSite : 'none',
+    secure: isProduction,
+    sameSite: isProduction ? 'none' : sameSite,
     path: '/',
   }
 }
