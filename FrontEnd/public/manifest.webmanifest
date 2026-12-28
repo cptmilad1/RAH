@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "راه | همراه شما در شهر",
+  "short_name": "راه",
+  "description": "راه؛ همراه شما برای مسیرهای روزمره، سفرها و جابه‌جایی‌های شهری.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f1eb",
+  "theme_color": "#f3f1eb",
+  "categories": ["travel", "navigation", "transportation"],
+  "icons": [
+    {
+      "src": "/icons/rah-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/rah-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
