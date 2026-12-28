@@ -1,4 +1,5 @@
 import i18n from '../../settings/locals/i18n.js'
+import BrandLogo from '../../../global/BrandLogo.jsx'
 const GreenSide = ({heroRef}) => {
 
     return(
@@ -11,7 +12,7 @@ const GreenSide = ({heroRef}) => {
         <div className="pointer-events-none absolute bottom-0 right-0 -z-10 h-px w-[55%] bg-gradient-to-l from-[#d7f36a]/40 to-transparent" />
 
         <div data-hero-item className="flex items-center gap-3.5">
-          <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-[#d7f36a] text-[25px] font-black text-[#17352e] shadow-[0_8px_24px_rgba(215,243,106,0.16)] sm:size-[50px]">{i18n.t("ر")}</span>
+          <BrandLogo className="size-11 rounded-2xl sm:size-[50px]" />
           <div className="grid gap-1">
             <strong className="text-lg font-black sm:text-[22px]">{i18n.t("راه")}</strong>
             <span className="text-[9px] text-[#adc9b9] sm:text-[10px]">{i18n.t("همراهِ مسیرهای روزمره")}</span>
