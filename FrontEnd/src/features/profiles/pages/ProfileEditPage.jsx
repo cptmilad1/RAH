@@ -1,4 +1,5 @@
 import i18n from '../../settings/locals/i18n.js'
+import BrandLogo from '../../../global/BrandLogo.jsx'
 import { useEffect, useRef, useState } from 'react'
 import { zodResolver } from '@hookform/resolvers/zod'
 import gsap from 'gsap'
@@ -121,7 +122,7 @@ function ProfileEditPage() {
         <header className="mb-5 flex items-center justify-between sm:mb-7">
           <LinkBtn link={`profile/${id}`} title={i18n.t("بازگشت به پروفایل")} />
           <span className="flex items-center gap-2 text-sm font-black text-[#234a39]">
-            <span className="grid size-8 place-items-center rounded-[11px] bg-[#d7f36a] text-base text-[#17352e]">{i18n.t("ر")}</span>{i18n.t("راه")}</span>
+            <BrandLogo className="size-8 rounded-[11px]" />{i18n.t("راه")}</span>
         </header>
 
         <Card as="section" data-edit-panel variant="unstyled" className="overflow-hidden rounded-[20px] border border-[#e5ebe2] bg-white/[0.92] shadow-[0_18px_50px_rgba(22,57,43,0.07)]">
