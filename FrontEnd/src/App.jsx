@@ -7,6 +7,7 @@ import { useAuthStore } from './features/auth/authStore'
 import Routers from "./features/router/routes";
 import PresenceConnection from "./features/presence/PresenceConnection";
 import ToastViewport from './global/toast/ToastViewport'
+import InstallPrompt from './global/pwa/InstallPrompt'
 import { toast } from './global/toast/toastStore'
 
 const App = () => {
@@ -34,11 +35,12 @@ const App = () => {
 
   return (
     <>
-        <PresenceConnection />
-        <Routers/>
-        <ToastViewport />
+      <PresenceConnection />
+      <Routers />
+      <ToastViewport />
+      <InstallPrompt />
     </>
-  );
+  )
 }
- 
-export default App;
+
+export default App
